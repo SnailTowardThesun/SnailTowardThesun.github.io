@@ -3,7 +3,7 @@ lang: en
 author: SnailTowardThesun
 title: Android MediaPlayer
 categories: Streaming
-permalink: /流媒体相关/2017/05/14/android-mediaplayer-class.html
+permalink: /%E6%B5%81%E5%AA%92%E4%BD%93%E7%9B%B8%E5%85%B3/2017/05/14/android-mediaplayer-class.html
 tags: [Android, Streaming]
 ---
 

@@ -3,7 +3,7 @@ lang: en
 author: SnailTowardThesun
 title: "Algorithms Series: Topological Sort — Flattening Dependencies into a Linear Order"
 categories: Algorithms
-permalink: /算法系列/2026/10/26/algorithm-topological-sort.html
+permalink: /%E7%AE%97%E6%B3%95%E7%B3%BB%E5%88%97/2026/10/26/algorithm-topological-sort.html
 tags: [Graph Theory, Topological Sort, BFS, DFS, Python]
 ---
 

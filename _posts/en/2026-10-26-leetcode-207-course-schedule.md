@@ -43,7 +43,7 @@ Explanation: There are a total of 2 courses to take. To take course 1 you should
 
 ## Approach
 
-`[a, b]` means "finish `b` before taking `a`", which we model as a directed edge `b -> a`. A course can be started if and only if all of its prerequisites are done, and all courses can be finished if and only if this directed graph **contains no cycles**—every course on a cycle waits on another, deadlocking the entire loop. Thus "course scheduling" reduces to "cycle detection in a directed graph", the decision version of [Topological Sort]({% post_url 2026-10-26-algorithm-topological-sort %}): it only asks *whether* a valid schedule exists, not *what* that schedule is (outputting the actual order is the constructive version, No.210).
+`[a, b]` means "finish `b` before taking `a`", which we model as a directed edge `b -> a`. A course can be started if and only if all of its prerequisites are done, and all courses can be finished if and only if this directed graph **contains no cycles**—every course on a cycle waits on another, deadlocking the entire loop. Thus "course scheduling" reduces to "cycle detection in a directed graph", the decision version of [Topological Sort]({% post_url en/2026-10-26-algorithm-topological-sort %}): it only asks *whether* a valid schedule exists, not *what* that schedule is (outputting the actual order is the constructive version, No.210).
 
 We detect cycles with three-color DFS. Each vertex tracks a state:
 

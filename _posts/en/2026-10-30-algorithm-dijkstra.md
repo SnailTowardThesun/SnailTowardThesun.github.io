@@ -4,7 +4,7 @@ author: SnailTowardThesun
 title: "Algorithm Series--Dijkstra: Shortest Path Rippling Outward from the Source"
 categories: Algorithms
 tags: [Graph Theory, Shortest Path, Dijkstra, Greedy, Heap, Python]
-permalink: /算法系列/2026/10/30/algorithm-dijkstra.html
+permalink: /%E7%AE%97%E6%B3%95%E7%B3%BB%E5%88%97/2026/10/30/algorithm-dijkstra.html
 ---
 
 > In 1956, at a café in Amsterdam, Dijkstra designed this algorithm in twenty minutes to answer "what is the fastest way from Rotterdam to Groningen?" Today, smartphone navigation and OSPF routers still run on it.

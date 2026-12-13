@@ -3,7 +3,7 @@ lang: en
 author: SnailTowardThesun
 title: ijkplayer Demo
 categories: Streaming
-permalink: /流媒体相关/2017/07/11/ijkplayer-demo.html
+permalink: /%E6%B5%81%E5%AA%92%E4%BD%93%E7%9B%B8%E5%85%B3/2017/07/11/ijkplayer-demo.html
 tags: [Streaming, Media Player]
 ---
 

@@ -3,7 +3,7 @@ lang: en
 author: SnailTowardThesun
 title: "Algorithm Series: Sorting Algorithms"
 categories: Algorithms
-permalink: /算法系列/2017/05/22/algorithm-sort.html
+permalink: /%E7%AE%97%E6%B3%95%E7%B3%BB%E5%88%97/2017/05/22/algorithm-sort.html
 tags: [Sorting]
 ---
 

@@ -4,7 +4,7 @@ author: SnailTowardThesun
 title: Building a Simple HTML5 Live Streaming Player
 categories: Streaming
 tags: [Streaming Media, Player]
-permalink: /流媒体相关/2017/10/29/online-html5-player.html
+permalink: /%E6%B5%81%E5%AA%92%E4%BD%93%E7%9B%B8%E5%85%B3/2017/10/29/online-html5-player.html
 ---
 
 > HTML5 video is the mainstream approach for web playback, making format compatibility essential knowledge for developers.

@@ -24,7 +24,7 @@ Given the head of a singly linked list `head`, return the node where the cycle b
 
 ## Approach
 
-First locate a meeting point inside the cycle using [Problem 141's fast-and-slow pointers approach]({% post_url 2026-11-22-leetcode-141-linked-list-cycle %}). Both pointers start at `head`; `slow` advances one step per iteration while `fast` advances two. If a cycle exists, once both enter it their relative gap shrinks by 1 step per iteration, so they meet within at most one full lap. Otherwise, `fast` reaches the end of the list.
+First locate a meeting point inside the cycle using [Problem 141's fast-and-slow pointers approach]({% post_url en/2026-11-22-leetcode-141-linked-list-cycle %}). Both pointers start at `head`; `slow` advances one step per iteration while `fast` advances two. If a cycle exists, once both enter it their relative gap shrinks by 1 step per iteration, so they meet within at most one full lap. Otherwise, `fast` reaches the end of the list.
 
 Next, reset one pointer to `head` while keeping the other at the meeting point, and advance **both** one step at a time. **The first node where they meet is the cycle entry.**
 

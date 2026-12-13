@@ -3,7 +3,7 @@ lang: en
 author: SnailTowardThesun
 title: "Algorithms Series: Union-Find — Compressing Connectivity into a Shallow Tree"
 categories: Algorithms
-permalink: /算法系列/2026/10/25/algorithm-union-find.html
+permalink: /%E7%AE%97%E6%B3%95%E7%B3%BB%E5%88%97/2026/10/25/algorithm-union-find.html
 tags: [Data Structures, Union Find, Python]
 ---
 
