@@ -107,3 +107,47 @@
     }
   }
 }
+
+/* ===================== 顶栏双语切换按钮 ===================== */
+
+#topbar .topbar-actions {
+  gap: 0.5rem;
+  flex-shrink: 0;
+
+  search {
+    margin-right: 0;
+  }
+
+  // 移动端搜索展开时临时隐藏切换按钮，给输入框留足宽度
+  #search.d-flex ~ #lang-switch {
+    display: none;
+  }
+}
+
+#lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text-muted-color);
+  background: var(--main-bg);
+  border: 1px solid var(--search-border-color);
+  border-radius: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+
+  i {
+    font-size: 0.82rem;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--heading-color);
+    border-color: var(--heading-color);
+    text-decoration: none;
+  }
+}

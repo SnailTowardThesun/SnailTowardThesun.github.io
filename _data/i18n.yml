@@ -1,0 +1,14 @@
+zh-CN:
+  tagline: "LeetCode 刷题笔记 · C++ / Rust 题解"
+  description: "LeetCode 刷题笔记：C++ 与 Rust 题解、算法思路与复杂度分析。"
+  switch_label: "EN"
+  switch_aria: "Switch to English"
+  fallback_notice: ""
+
+en:
+  tagline: "LeetCode Notes · C++ / Rust Solutions"
+  description: "LeetCode study notes: C++ and Rust solutions, algorithm explanations, and complexity analysis."
+  switch_label: "中文"
+  switch_aria: "切换到中文"
+  fallback_notice: "This post has not been translated into English yet. Showing the original Chinese version."
+  fallback_link_text: "View original Chinese page"

@@ -1,0 +1,13 @@
+{% comment %}
+  Emit hreflang alternate links for bilingual SEO without duplicating the
+  canonical tag already emitted by jekyll-seo-tag.
+  Skip per-tag / per-category archive pages and 404 since translated tags may
+  not exist symmetrically in both languages.
+{% endcomment %}
+{% unless page.layout == 'tag' or page.layout == 'category' or page.url == '/404.html' %}
+  {% assign base_url = site.url | append: site.baseurl %}
+  {% assign clean_url = page.url | default: '/' %}
+  <link rel="alternate" hreflang="{{ site.default_lang }}" href="{{ base_url }}{{ clean_url }}">
+  <link rel="alternate" hreflang="en" href="{{ base_url }}/en{{ clean_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ base_url }}{{ clean_url }}">
+{% endunless %}

@@ -8,6 +8,30 @@ theme: jekyll-theme-chirpy
 # otherwise, the layout language will use the default value of 'en'.
 lang: zh-CN
 
+# Bilingual (jekyll-polyglot) settings
+plugins:
+  - jekyll-polyglot
+
+languages: ["zh-CN", "en"]
+default_lang: "zh-CN"
+lang_from_path: false
+parallel_localization: false
+lang_vars:
+  - lang
+exclude_from_localization:
+  - assets/img
+  - assets/css
+  - assets/js/dist
+  - assets/20200406
+  - assets/base64
+  - category
+  - favicon.ico
+  - p1879604323.png
+  - robots.txt
+  - app.min.js
+  - sw.min.js
+  - Dockerfile
+
 # Change to your timezone › https://zones.arilyn.cc
 timezone: Asia/Shanghai
 
@@ -188,6 +212,11 @@ defaults:
       # to update the code of all other post links in this project.
       # 显式模板（defaults 中不支持 `date` 简写），保持与旧站 URL 完全一致
       permalink: /:categories/:year/:month/:day/:title.html
+  - scope:
+      path: _posts/en
+      type: posts
+    values:
+      lang: en
   - scope:
       path: _drafts
     values:

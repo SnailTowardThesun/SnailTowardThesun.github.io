@@ -1,5 +1,7 @@
 ---
 # the default layout is 'page'
+lang: zh-CN
+page_id: about
 icon: fas fa-info-circle
 order: 4
 ---
